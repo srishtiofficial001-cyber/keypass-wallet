@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "TransactionHelper",
+  "sourceName": "@matterlabs/zksync-contracts/l2/system-contracts/TransactionHelper.sol",
+  "abi": [],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea2646970667358221220f7689dda2372ba0417e21ce6f86cdd53edc802c728f0656fe8a77ba29efff5e664736f6c63430008100033",
+  "deployedBytecode": "0x600080fdfea2646970667358221220f7689dda2372ba0417e21ce6f86cdd53edc802c728f0656fe8a77ba29efff5e664736f6c63430008100033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "SignedMath",
+  "sourceName": "@openzeppelin/contracts/utils/math/SignedMath.sol",
+  "abi": [],
+  "bytecode": "0x60808060405234601757603a9081601d823930815050f35b600080fdfe600080fdfea2646970667358221220e5f16db09faef3de6fd4e7aa44f98c140a32499d420dcd191474d014cc1f7a3664736f6c63430008100033",
+  "deployedBytecode": "0x600080fdfea2646970667358221220e5f16db09faef3de6fd4e7aa44f98c140a32499d420dcd191474d014cc1f7a3664736f6c63430008100033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}
